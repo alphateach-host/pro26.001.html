@@ -63,6 +63,9 @@
             filter: drop-shadow(0 0 5px rgba(139, 92, 246, 0.3));
         }
 
+        section {
+            margin-bottom: 50px;
+        }
         /* ===== BACKGROUND (APPROVED) ===== */
 
         .ui-mesh-layer {
@@ -91,9 +94,6 @@
             padding: 140px clamp(20px, 5vw, 72px) 200px;
         }
 
-        section {
-            margin-bottom: 140px;
-        }
 
         /* ===== HERO ===== */
 
@@ -296,7 +296,259 @@
                 padding: 22px;
             }
         }
+        
+        /* Style *financial-report* */
+.financial-report {
+    max-width: 1100px;
+    margin: 160px auto;
+    padding: 0 clamp(20px, 5vw, 72px);
+}
+.financial-header {
+    max-width: 720px;
+    margin-bottom: 80px;
+}
+.financial-header h2 {
+    font-size: clamp(26px, 4vw, 36px);
+    margin-bottom: 18px;
+    background: linear-gradient(to right, #fff, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.financial-header p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--ink-soft);
+}
+.financial-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: clamp(30px, 5vw, 80px);
+}
+.financial-column {
+    background: rgba(255,255,255,0.035);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 24px;
+    padding: clamp(30px, 4vw, 50px);
+    backdrop-filter: blur(12px);
+}
+.financial-column h3 {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #e0e7ff;
+}
+.financial-total {
+    background: rgba(99,102,241,0.08);
+    border: 1px solid rgba(99,102,241,0.35);
+    border-radius: 18px;
+    padding: 22px;
+    margin-bottom: 30px;
+}
+.financial-total.usage {
+    background: rgba(168,85,247,0.08);
+    border-color: rgba(168,85,247,0.35);
+}
+.financial-total span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #94a3b8;
+}
+.financial-total strong {
+    display: block;
+    font-family: 'Michroma', sans-serif;
+    font-size: 22px;
+    margin-top: 8px;
+    color: #fff;
+}
+.financial-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    font-size: 14px;
+    color: #cbd5f5;
+}
+.financial-item:last-child {
+    border-bottom: none;
+}
+.financial-item b {
+    color: #fff;
+}
+.financial-item.highlight b {
+    color: #a855f7;
+}
+.financial-note {
+    margin-top: 80px;
+    background: rgba(99,102,241,0.05);
+    border: 1px dashed rgba(168,85,247,0.35);
+    border-radius: 20px;
+    padding: 28px;
+}
+.financial-note p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #cbd5f5;
+    margin: 0;
+}
 
+@media (max-width: 900px) {
+    .financial-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+    /* ===== TOKEN ACQUISITION ===== */
+.token-acquisition {
+    max-width: 1100px;
+    margin: 160px auto;
+    padding: 0 clamp(20px, 5vw, 72px);
+}
+.token-header {
+    max-width: 760px;
+    margin-bottom: 80px;
+}
+.token-header h2 {
+    font-size: clamp(26px, 4vw, 36px);
+    margin-bottom: 18px;
+    background: linear-gradient(to right, #fff, #6366f1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.token-header p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--ink-soft);
+}
+.token-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+}
+.token-card {
+    background: rgba(255,255,255,0.035);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 22px;
+    padding: 28px;
+    backdrop-filter: blur(12px);
+}
+.token-card.highlight {
+    border-color: rgba(99,102,241,0.45);
+    box-shadow: 0 0 0 1px rgba(99,102,241,0.15);
+}
+.token-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #94a3b8;
+}
+.token-card h3 {
+    margin: 14px 0 12px;
+    font-size: 18px;
+    color: #fff;
+}
+.token-card p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    margin-bottom: 14px;
+}
+.token-card ul {
+    padding-left: 18px;
+    margin: 0;
+}
+.token-card li {
+    font-size: 12px;
+    margin-bottom: 6px;
+    color: #cbd5f5;
+}
+.cryptocurrecyinfo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+    margin-top: 80px;
+}
+.sc-info,
+.wallet-info {
+    background: rgba(255,255,255,0.035);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 22px;
+    padding: 28px;
+    backdrop-filter: blur(12px);
+}
+.sc-info {
+    border-color: rgba(99,102,241,0.45);
+    box-shadow: 0 0 0 1px rgba(99,102,241,0.15);
+}
+.registry-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #94a3b8;
+}
+.sc-info h3,
+.wallet-info h3 {
+    margin: 14px 0 12px;
+    font-size: 18px;
+    color: #fff;
+}
+.registry-row {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 12px;
+    margin-bottom: 18px;
+    color: var(--ink-soft);
+}
+.registry-row.mono b {
+    font-family: monospace;
+    font-size: 12px;
+    word-break: break-all;
+    color: #e5e7eb;
+}
+.copy-btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.15);
+    background: rgba(255,255,255,0.05);
+    color: #e5e7eb;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+.copy-btn:hover {
+    background: linear-gradient(90deg, #6366f1, #818cf8);
+    color: #fff;
+    box-shadow: 0 0 16px rgba(99,102,241,0.35);
+}
+.copy-btn.copied {
+    background: rgba(34,197,94,0.12);
+    border-color: rgba(34,197,94,0.5);
+    color: #22c55e;
+}
+.token-note {
+    margin-top: 80px;
+    background: rgba(99,102,241,0.05);
+    border: 1px dashed rgba(168,85,247,0.35);
+    border-radius: 20px;
+    padding: 26px;
+}
+.token-note p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #cbd5f5;
+    margin: 0;
+}
+.token-card.highlight {
+    border-color: rgba(255,255,255,0.08) !important;
+    box-shadow: none !important;
+}
+
+
+.sc-info {
+}
         /* ===== SMART ADAPTIVE RECRUITMENT PORTAL ===== */
         .recruitment-portal {
             display: grid;
@@ -786,6 +1038,161 @@
                 </li>
             </ol>
         </section>
+        
+        <section class="financial-report">
+    <div class="financial-header">
+        <h2>Financial Report</h2>
+        <p>
+            Capital inflow and outflow are separated to ensure
+            clarity, accountability, and deterministic reporting.
+        </p>
+    </div>
+    <div class="financial-grid">
+        <div class="financial-column">
+            <h3>Total Investment</h3>
+
+            <div class="financial-total">
+                <span>Aggregated Capital</span>
+                <strong>$150</strong>
+            </div>
+            <div class="financial-item">
+                <span>Founding Capital</span>
+                <b>$0</b>
+            </div>
+
+            <div class="financial-item">
+                <span>Private / Angel Investors</span>
+                <b>$150</b>
+            </div>
+
+            <div class="financial-item highlight">
+                <span>Protocol Revenue</span>
+                <b>$0</b>
+            </div>
+        </div>
+        <div class="financial-column">
+            <h3>Total Fund Usage</h3>
+            <div class="financial-total usage">
+                <span>Total Allocated</span>
+                <strong>$0</strong>
+            </div>
+            <div class="financial-item">
+                <span>Core Development</span>
+                <b>$0</b>
+            </div>
+            <div class="financial-item">
+                <span>Infrastructure & Nodes</span>
+                <b>0</b>
+            </div>
+            <div class="financial-item">
+                <span>Security & Audits</span>
+                <b>$0</b>
+            </div>
+            <div class="financial-item">
+                <span>DAO Treasury</span>
+                <b>$0</b>
+            </div>
+            <div class="financial-item">
+                <span>Legal & Operations</span>
+                <b>$0</b>
+            </div>
+        </div>
+    </div>
+    <div class="financial-note">
+        <p>
+            <b>Reporting Policy:</b>  
+            All investment inflows and fund usage are reconciled periodically.
+            Records are verifiable and prepared for independent audit or
+            decentralized anchoring.
+        </p>
+    </div>
+</section>
+
+<section class="token-acquisition">
+    <div class="token-header">
+        <h2>Token Acquisition</h2>
+        <p>
+            The BlackFury Token is a utility asset designed to enable
+            internal transactions, services, and protocol-level operations
+            within the BlackFury.OS ecosystem.
+        </p>
+    </div>
+    <div class="token-grid">
+        <div class="token-card highlight">
+            <span class="token-label">Primary Method</span>
+            <h3>Native OS Wallet</h3>
+            <p>
+                Tokens can be acquired directly inside BlackFury.OS through
+                the built-in wallet interface using supported blockchain networks.
+            </p>
+            <ul>
+                <li>Integrated system wallet</li>
+                <li>On-chain verification</li>
+                <li>Instant OS-level availability</li>
+            </ul>
+        </div>
+        <div class="token-card">
+            <span class="token-label">External Entry</span>
+            <h3>Decentralized Exchange</h3>
+            <p>
+                Users may acquire tokens through approved decentralized exchanges
+                and transfer them into BlackFury.OS.
+            </p>
+            <ul>
+                <li>Non-custodial trading</li>
+                <li>Standard wallet compatibility</li>
+                <li>Transparent liquidity pools</li>
+            </ul>
+        </div>
+        <div class="token-card">
+            <span class="token-label">Protocol Incentive</span>
+            <h3>Contribution Rewards</h3>
+            <p>
+                Tokens are distributed to contributors who participate in
+                development, security audits, or ecosystem growth.
+            </p>
+            <ul>
+                <li>Verified contributions</li>
+                <li>Smart-contract distribution</li>
+                <li>Merit-based allocation</li>
+            </ul>
+        </div>
+    </div>
+<div class="cryptocurrecyinfo">
+    <div class="sc-info">
+        <span class="registry-label">Utility Token</span>
+        <h3>BlackFury Token Contract</h3>
+        <div class="registry-row mono">
+            <span>Contract Address</span>
+            <b id="bfContract">0xF9E4D3C2B1A09876543210FEDCBA987654321000</b>
+        </div>
+        <button class="copy-btn" onclick="copyAddress('bfContract', this)">
+            Copy Contract
+        </button>
+    </div>
+    <div class="wallet-info">
+        <span class="registry-label">Protocol Treasury</span>
+        <h3>Treasury Wallet</h3>
+
+        <div class="registry-row mono">
+            <span>Wallet Address</span>
+            <b id="bfWallet">0xA1b3C4D5E6F7890123456789ABCDEF123456789</b>
+        </div>
+        <button class="copy-btn" onclick="copyAddress('bfWallet', this)">
+            Copy Address
+        </button>
+    </div>
+</div>
+    <div class="token-note">
+        <p>
+            <b>Utility Notice:</b>  
+            The BlackFury Token is not designed as an investment vehicle.
+            It functions exclusively as a transactional and operational unit
+            within the BlackFury.OS environment.
+        </p>
+    </div>
+</section>
+
 
         <section class="recruitment-portal">
             <div class="portal-briefing">
@@ -811,7 +1218,7 @@
                     </div>
                 </div>
 
-                <a href="mailto:dev@alpha.technology" class="btn-command">
+                <a href="https://wa.me/628777636677?text=*INFO*Recruitment%20BlackFuryOs%20" class="btn-command">
                     <span>INITIATE APPLICATION</span>
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                 </a>
@@ -884,5 +1291,32 @@
             </div>
         </div>
     </footer>
+    
+    <script>
+function copyAddress(id, btn) {
+    const el = document.getElementById(id);
+    if (!el) return;
+
+    const text = el.innerText.trim();
+
+    if (!navigator.clipboard) {
+        alert("Clipboard not supported");
+        return;
+    }
+
+    navigator.clipboard.writeText(text).then(() => {
+        const original = btn.innerText;
+        btn.innerText = "Copied ✓";
+        btn.classList.add("copied");
+
+        setTimeout(() => {
+            btn.innerText = original;
+            btn.classList.remove("copied");
+        }, 2000);
+    }).catch(err => {
+        console.error("Copy failed:", err);
+    });
+}
+</script>
 </body>
 </html>
